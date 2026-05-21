@@ -1,0 +1,17 @@
+C:\spring\quiz\src\main\java\com\quiz\app\controladores\AsociacionController.java
+C:\spring\quiz\src\main\java\com\quiz\app\controladores\ClubController.java
+C:\spring\quiz\src\main\java\com\quiz\app\controladores\CompeticionController.java
+C:\spring\quiz\src\main\java\com\quiz\app\controladores\EntrenadorController.java
+C:\spring\quiz\src\main\java\com\quiz\app\controladores\HomeController.java
+C:\spring\quiz\src\main\java\com\quiz\app\controladores\JugadorController.java
+C:\spring\quiz\src\main\java\com\quiz\app\models\Asociacion.java
+C:\spring\quiz\src\main\java\com\quiz\app\models\Club.java
+C:\spring\quiz\src\main\java\com\quiz\app\models\Competicion.java
+C:\spring\quiz\src\main\java\com\quiz\app\models\Entrenador.java
+C:\spring\quiz\src\main\java\com\quiz\app\models\Jugador.java
+C:\spring\quiz\src\main\java\com\quiz\app\QuizApplication.java
+C:\spring\quiz\src\main\java\com\quiz\app\repository\AsociacionRepository.java
+C:\spring\quiz\src\main\java\com\quiz\app\repository\ClubRepository.java
+C:\spring\quiz\src\main\java\com\quiz\app\repository\CompeticionRepository.java
+C:\spring\quiz\src\main\java\com\quiz\app\repository\EntrenadorRepository.java
+C:\spring\quiz\src\main\java\com\quiz\app\repository\JugadorRepository.java
